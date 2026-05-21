@@ -1,0 +1,8 @@
+{
+  "solution": {
+    "path": "CarRentalManagement.slnx",
+    "projects": [
+      "CarRentalManagement.csproj"
+    ]
+  }
+}
